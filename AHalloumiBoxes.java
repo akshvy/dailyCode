@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class AHalloumiBoxes {
     public static void main(String[] args){
         Scanner scanner = new Scanner(System.in);
-        
+
         int t = scanner.nextInt();
 
         while(t-- > 0){
@@ -17,6 +17,7 @@ public class AHalloumiBoxes {
 
             if (k > 1){
                 System.out.println("YES");
+                continue;
             }
 
             boolean sorted = true;
